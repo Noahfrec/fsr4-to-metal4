@@ -2,7 +2,7 @@
 
 A lightweight C/C++/Objective-C++ translation layer that intercepts **AMD FSR 4** (FidelityFX SDK 2.x) Upscaling and Frame Generation calls (`amd_fidelityfx_loader.dll`) and routes them to Apple **Metal 4 / MetalFX** (`MTL4FXTemporalScaler` & `MTL4FXFrameInterpolator`).
 
-Built around the same shared `unified_upscaler.h` abstraction used by `xess3-to-metal4`, so XeSS 3, FSR 4, and future DLSS 5 frontends share one Metal 4 backend.
+Built around a shared unified_upscaler.h abstraction so XeSS and DLSS frontends can be added on top of the exact same Metal 4 backend.
 
 ## Translation Mapping
 
